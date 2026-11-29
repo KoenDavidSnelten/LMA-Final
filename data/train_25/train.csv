@@ -1,0 +1,637 @@
+instance_id,pair_id,text1,text2,label
+dico_phrasis_0000005__en-en__flipped,dico_phrasis_0000005,ballistic missiles,missiles,FORWARD_ENTAILMENT
+dico_phrasis_0000005__en-en__original,dico_phrasis_0000005,missiles,ballistic missiles,BACKWARD_ENTAILMENT
+dico_phrasis_0000011__en-en__flipped,dico_phrasis_0000011,Landslide Win,'s win,FORWARD_ENTAILMENT
+dico_phrasis_0000011__en-en__original,dico_phrasis_0000011,'s win,Landslide Win,BACKWARD_ENTAILMENT
+dico_phrasis_0000015__en-en__flipped,dico_phrasis_0000015,in Gulf waters,into sea,FORWARD_ENTAILMENT
+dico_phrasis_0000015__en-en__original,dico_phrasis_0000015,into sea,in Gulf waters,BACKWARD_ENTAILMENT
+dico_phrasis_0000016__en-en__flipped,dico_phrasis_0000016,as any president,'s president,FORWARD_ENTAILMENT
+dico_phrasis_0000016__en-en__original,dico_phrasis_0000016,'s president,as any president,BACKWARD_ENTAILMENT
+dico_phrasis_0000017__en-en__flipped,dico_phrasis_0000017,at New Orleans Parade Shooting,in New Orleans shooting,FORWARD_ENTAILMENT
+dico_phrasis_0000017__en-en__original,dico_phrasis_0000017,in New Orleans shooting,at New Orleans Parade Shooting,BACKWARD_ENTAILMENT
+dico_phrasis_0000025__en-en__flipped,dico_phrasis_0000025,for Boston victims,Boston victims,FORWARD_ENTAILMENT
+dico_phrasis_0000025__en-en__original,dico_phrasis_0000025,Boston victims,for Boston victims,BACKWARD_ENTAILMENT
+dico_phrasis_0000028__en-en__flipped,dico_phrasis_0000028,for plan,proposal,FORWARD_ENTAILMENT
+dico_phrasis_0000028__en-en__original,dico_phrasis_0000028,proposal,for plan,BACKWARD_ENTAILMENT
+dico_phrasis_0000029__en-en__flipped,dico_phrasis_0000029,after full 5 years in captivity,after almost five years captivity,FORWARD_ENTAILMENT
+dico_phrasis_0000029__en-en__original,dico_phrasis_0000029,after almost five years captivity,after full 5 years in captivity,BACKWARD_ENTAILMENT
+dico_phrasis_0000047__en-en__flipped,dico_phrasis_0000047,Bangladesh collapse deaths,death toll,FORWARD_ENTAILMENT
+dico_phrasis_0000047__en-en__original,dico_phrasis_0000047,death toll,Bangladesh collapse deaths,BACKWARD_ENTAILMENT
+dico_phrasis_0000048__en-en__flipped,dico_phrasis_0000048,Italy gov 't,Italy,FORWARD_ENTAILMENT
+dico_phrasis_0000048__en-en__original,dico_phrasis_0000048,Italy,Italy gov 't,BACKWARD_ENTAILMENT
+dico_phrasis_0000057__en-en__flipped,dico_phrasis_0000057,historic Crusader castle,Crusader castle,FORWARD_ENTAILMENT
+dico_phrasis_0000057__en-en__original,dico_phrasis_0000057,Crusader castle,historic Crusader castle,BACKWARD_ENTAILMENT
+dico_phrasis_0000065__en-en__flipped,dico_phrasis_0000065,South Africans,South Africa,FORWARD_ENTAILMENT
+dico_phrasis_0000065__en-en__original,dico_phrasis_0000065,South Africa,South Africans,BACKWARD_ENTAILMENT
+dico_phrasis_0000069__en-en__flipped,dico_phrasis_0000069,US drone strike,Air strike,FORWARD_ENTAILMENT
+dico_phrasis_0000069__en-en__original,dico_phrasis_0000069,Air strike,US drone strike,BACKWARD_ENTAILMENT
+dico_phrasis_0000074__en-en__flipped,dico_phrasis_0000074,U.S. judge,Judge,FORWARD_ENTAILMENT
+dico_phrasis_0000074__en-en__original,dico_phrasis_0000074,Judge,U.S. judge,BACKWARD_ENTAILMENT
+dico_phrasis_0000075__en-en__flipped,dico_phrasis_0000075,N.C. State Fair ride operator,Ride operator,FORWARD_ENTAILMENT
+dico_phrasis_0000075__en-en__original,dico_phrasis_0000075,Ride operator,N.C. State Fair ride operator,BACKWARD_ENTAILMENT
+dico_phrasis_0000077__en-en__flipped,dico_phrasis_0000077,in Myrtle Beach shootings,in Miami shooting,FORWARD_ENTAILMENT
+dico_phrasis_0000077__en-en__original,dico_phrasis_0000077,in Miami shooting,in Myrtle Beach shootings,BACKWARD_ENTAILMENT
+dico_phrasis_0000083__en-en__flipped,dico_phrasis_0000083,Canadian government,Canada,FORWARD_ENTAILMENT
+dico_phrasis_0000083__en-en__original,dico_phrasis_0000083,Canada,Canadian government,BACKWARD_ENTAILMENT
+dico_phrasis_0000105__en-en__flipped,dico_phrasis_0000105,a large camera,a camera,FORWARD_ENTAILMENT
+dico_phrasis_0000105__en-en__original,dico_phrasis_0000105,a camera,a large camera,BACKWARD_ENTAILMENT
+dico_phrasis_0000108__en-en__flipped,dico_phrasis_0000108,A small dog,a dog,FORWARD_ENTAILMENT
+dico_phrasis_0000108__en-en__original,dico_phrasis_0000108,a dog,A small dog,BACKWARD_ENTAILMENT
+dico_phrasis_0000117__en-en__flipped,dico_phrasis_0000117,The skinny brown dog,The brown dog,FORWARD_ENTAILMENT
+dico_phrasis_0000117__en-en__original,dico_phrasis_0000117,The brown dog,The skinny brown dog,BACKWARD_ENTAILMENT
+dico_phrasis_0000119__en-en__flipped,dico_phrasis_0000119,of children,of four children,FORWARD_ENTAILMENT
+dico_phrasis_0000119__en-en__original,dico_phrasis_0000119,of four children,of children,BACKWARD_ENTAILMENT
+dico_phrasis_0000134__en-en__flipped,dico_phrasis_0000134,A medium sized brown and white streaked dog,A white and tan dog,FORWARD_ENTAILMENT
+dico_phrasis_0000134__en-en__original,dico_phrasis_0000134,A white and tan dog,A medium sized brown and white streaked dog,BACKWARD_ENTAILMENT
+dico_phrasis_0000144__en-en__flipped,dico_phrasis_0000144,in foam bubbles,with bubbles,FORWARD_ENTAILMENT
+dico_phrasis_0000144__en-en__original,dico_phrasis_0000144,with bubbles,in foam bubbles,BACKWARD_ENTAILMENT
+dico_phrasis_0000156__en-en__flipped,dico_phrasis_0000156,in a snowy field,in the white snow,FORWARD_ENTAILMENT
+dico_phrasis_0000156__en-en__original,dico_phrasis_0000156,in the white snow,in a snowy field,BACKWARD_ENTAILMENT
+dico_phrasis_0000163__en-en__flipped,dico_phrasis_0000163,on a snowy hill,in the snow,FORWARD_ENTAILMENT
+dico_phrasis_0000163__en-en__original,dico_phrasis_0000163,in the snow,on a snowy hill,BACKWARD_ENTAILMENT
+dico_phrasis_0000173__en-en__flipped,dico_phrasis_0000173,on a tree branch,a tree,FORWARD_ENTAILMENT
+dico_phrasis_0000173__en-en__original,dico_phrasis_0000173,a tree,on a tree branch,BACKWARD_ENTAILMENT
+dico_phrasis_0000189__en-en__flipped,dico_phrasis_0000189,along a colorful beach,along a beach,FORWARD_ENTAILMENT
+dico_phrasis_0000189__en-en__original,dico_phrasis_0000189,along a beach,along a colorful beach,BACKWARD_ENTAILMENT
+dico_phrasis_0000195__en-en__flipped,dico_phrasis_0000195,St. Bernard dog,The large brown and white dog,FORWARD_ENTAILMENT
+dico_phrasis_0000195__en-en__original,dico_phrasis_0000195,The large brown and white dog,St. Bernard dog,BACKWARD_ENTAILMENT
+dico_phrasis_0000196__en-en__flipped,dico_phrasis_0000196,on a red couch,on a couch,FORWARD_ENTAILMENT
+dico_phrasis_0000196__en-en__original,dico_phrasis_0000196,on a couch,on a red couch,BACKWARD_ENTAILMENT
+dico_phrasis_0000208__en-en__flipped,dico_phrasis_0000208,A female toddler,Baby,FORWARD_ENTAILMENT
+dico_phrasis_0000208__en-en__original,dico_phrasis_0000208,Baby,A female toddler,BACKWARD_ENTAILMENT
+dico_phrasis_0000212__en-en__flipped,dico_phrasis_0000212,Two grey dogs,Two dogs,FORWARD_ENTAILMENT
+dico_phrasis_0000212__en-en__original,dico_phrasis_0000212,Two dogs,Two grey dogs,BACKWARD_ENTAILMENT
+dico_phrasis_0000228__en-en__flipped,dico_phrasis_0000228,Saudi Women,women,FORWARD_ENTAILMENT
+dico_phrasis_0000228__en-en__original,dico_phrasis_0000228,women,Saudi Women,BACKWARD_ENTAILMENT
+dico_phrasis_0000238__en-en__flipped,dico_phrasis_0000238,in mixed-sex school ` ban ',mixed sex schools ban,FORWARD_ENTAILMENT
+dico_phrasis_0000238__en-en__original,dico_phrasis_0000238,mixed sex schools ban,in mixed-sex school ` ban ',BACKWARD_ENTAILMENT
+dico_phrasis_0000247__en-en__flipped,dico_phrasis_0000247,at protesters,protests,FORWARD_ENTAILMENT
+dico_phrasis_0000247__en-en__original,dico_phrasis_0000247,protests,at protesters,BACKWARD_ENTAILMENT
+dico_phrasis_0000254__en-en__flipped,dico_phrasis_0000254,about Syria,Syria,FORWARD_ENTAILMENT
+dico_phrasis_0000254__en-en__original,dico_phrasis_0000254,Syria,about Syria,BACKWARD_ENTAILMENT
+dico_phrasis_0000261__en-en__flipped,dico_phrasis_0000261,bomb attacks,bomb,FORWARD_ENTAILMENT
+dico_phrasis_0000261__en-en__original,dico_phrasis_0000261,bomb,bomb attacks,BACKWARD_ENTAILMENT
+dico_phrasis_0000267__en-en__flipped,dico_phrasis_0000267,6 dead,One dead,FORWARD_ENTAILMENT
+dico_phrasis_0000267__en-en__original,dico_phrasis_0000267,One dead,6 dead,BACKWARD_ENTAILMENT
+dico_phrasis_0000269__en-en__flipped,dico_phrasis_0000269,world credibility,Credibility,FORWARD_ENTAILMENT
+dico_phrasis_0000269__en-en__original,dico_phrasis_0000269,Credibility,world credibility,BACKWARD_ENTAILMENT
+dico_phrasis_0000272__en-en__flipped,dico_phrasis_0000272,as Morsi supporters,Four Morsi supporters,FORWARD_ENTAILMENT
+dico_phrasis_0000272__en-en__original,dico_phrasis_0000272,Four Morsi supporters,as Morsi supporters,BACKWARD_ENTAILMENT
+dico_phrasis_0000285__en-en__flipped,dico_phrasis_0000285,"1,800 more settler homes",1500 settler homes,FORWARD_ENTAILMENT
+dico_phrasis_0000285__en-en__original,dico_phrasis_0000285,1500 settler homes,"1,800 more settler homes",BACKWARD_ENTAILMENT
+dico_phrasis_0000291__en-en__flipped,dico_phrasis_0000291,25 more bodies,25 bodies,FORWARD_ENTAILMENT
+dico_phrasis_0000291__en-en__original,dico_phrasis_0000291,25 bodies,25 more bodies,BACKWARD_ENTAILMENT
+dico_phrasis_0000293__en-en__flipped,dico_phrasis_0000293,at Washington 's National Mall,on the National Mall,FORWARD_ENTAILMENT
+dico_phrasis_0000293__en-en__original,dico_phrasis_0000293,on the National Mall,at Washington 's National Mall,BACKWARD_ENTAILMENT
+dico_phrasis_0000314__en-en__flipped,dico_phrasis_0000314,seven attempted murder charges,murder charge,FORWARD_ENTAILMENT
+dico_phrasis_0000314__en-en__original,dico_phrasis_0000314,murder charge,seven attempted murder charges,BACKWARD_ENTAILMENT
+dico_phrasis_0000317__en-en__flipped,dico_phrasis_0000317,at least 15,15,FORWARD_ENTAILMENT
+dico_phrasis_0000317__en-en__original,dico_phrasis_0000317,15,at least 15,BACKWARD_ENTAILMENT
+dico_phrasis_0000320__en-en__flipped,dico_phrasis_0000320,11 foreign climbers,10 foreign tourists,FORWARD_ENTAILMENT
+dico_phrasis_0000320__en-en__original,dico_phrasis_0000320,10 foreign tourists,11 foreign climbers,BACKWARD_ENTAILMENT
+dico_phrasis_0000327__en-en__flipped,dico_phrasis_0000327,for gang-rape,for rape,FORWARD_ENTAILMENT
+dico_phrasis_0000327__en-en__original,dico_phrasis_0000327,for rape,for gang-rape,BACKWARD_ENTAILMENT
+dico_phrasis_0000334__en-en__flipped,dico_phrasis_0000334,after police,Police,FORWARD_ENTAILMENT
+dico_phrasis_0000334__en-en__original,dico_phrasis_0000334,Police,after police,BACKWARD_ENTAILMENT
+dico_phrasis_0000337__en-en__flipped,dico_phrasis_0000337,in northern Pakistan,Pakistani,FORWARD_ENTAILMENT
+dico_phrasis_0000337__en-en__original,dico_phrasis_0000337,Pakistani,in northern Pakistan,BACKWARD_ENTAILMENT
+dico_phrasis_0000343__en-en__flipped,dico_phrasis_0000343,short-range missiles,Missiles,FORWARD_ENTAILMENT
+dico_phrasis_0000343__en-en__original,dico_phrasis_0000343,Missiles,short-range missiles,BACKWARD_ENTAILMENT
+dico_phrasis_0000344__en-en__flipped,dico_phrasis_0000344,to US debt ceiling deals,in debt ceiling talks,FORWARD_ENTAILMENT
+dico_phrasis_0000344__en-en__original,dico_phrasis_0000344,in debt ceiling talks,to US debt ceiling deals,BACKWARD_ENTAILMENT
+dico_phrasis_0000355__en-en__flipped,dico_phrasis_0000355,of British no-frills airline easyJet,of easyJet,FORWARD_ENTAILMENT
+dico_phrasis_0000355__en-en__original,dico_phrasis_0000355,of easyJet,of British no-frills airline easyJet,BACKWARD_ENTAILMENT
+dico_phrasis_0000357__en-en__flipped,dico_phrasis_0000357,NSA whistleblower Edward Snowden,Whistleblower Edward Snowden,FORWARD_ENTAILMENT
+dico_phrasis_0000357__en-en__original,dico_phrasis_0000357,Whistleblower Edward Snowden,NSA whistleblower Edward Snowden,BACKWARD_ENTAILMENT
+dico_phrasis_0000358__en-en__flipped,dico_phrasis_0000358,on flight,flies,FORWARD_ENTAILMENT
+dico_phrasis_0000358__en-en__original,dico_phrasis_0000358,flies,on flight,BACKWARD_ENTAILMENT
+dico_phrasis_0000364__en-en__flipped,dico_phrasis_0000364,US drone strikes,US drones,FORWARD_ENTAILMENT
+dico_phrasis_0000364__en-en__original,dico_phrasis_0000364,US drones,US drone strikes,BACKWARD_ENTAILMENT
+dico_phrasis_0000368__en-en__flipped,dico_phrasis_0000368,NATO troops,NATO 3 troops,FORWARD_ENTAILMENT
+dico_phrasis_0000368__en-en__original,dico_phrasis_0000368,NATO 3 troops,NATO troops,BACKWARD_ENTAILMENT
+dico_phrasis_0000376__en-en__flipped,dico_phrasis_0000376,Five dead,Four dead,FORWARD_ENTAILMENT
+dico_phrasis_0000376__en-en__original,dico_phrasis_0000376,Four dead,Five dead,BACKWARD_ENTAILMENT
+dico_phrasis_0000377__en-en__flipped,dico_phrasis_0000377,as Indonesia train collides with fuel truck,in Indonesia train accident,FORWARD_ENTAILMENT
+dico_phrasis_0000377__en-en__original,dico_phrasis_0000377,in Indonesia train accident,as Indonesia train collides with fuel truck,BACKWARD_ENTAILMENT
+dico_phrasis_0000379__en-en__flipped,dico_phrasis_0000379,Austrian man,Austrian,FORWARD_ENTAILMENT
+dico_phrasis_0000379__en-en__original,dico_phrasis_0000379,Austrian,Austrian man,BACKWARD_ENTAILMENT
+dico_phrasis_0000385__en-en__flipped,dico_phrasis_0000385,at Athens shopping mall,at Greek shopping mall,FORWARD_ENTAILMENT
+dico_phrasis_0000385__en-en__original,dico_phrasis_0000385,at Greek shopping mall,at Athens shopping mall,BACKWARD_ENTAILMENT
+dico_phrasis_0000395__en-en__flipped,dico_phrasis_0000395,Pakistani Taliban chief Hakimullah Mehsud,as new Pakistani Taliban leader,FORWARD_ENTAILMENT
+dico_phrasis_0000395__en-en__original,dico_phrasis_0000395,as new Pakistani Taliban leader,Pakistani Taliban chief Hakimullah Mehsud,BACKWARD_ENTAILMENT
+dico_phrasis_0000401__en-en__flipped,dico_phrasis_0000401,After Buckingham Palace Arrest,arrested to Buckingham Palace,FORWARD_ENTAILMENT
+dico_phrasis_0000401__en-en__original,dico_phrasis_0000401,arrested to Buckingham Palace,After Buckingham Palace Arrest,BACKWARD_ENTAILMENT
+dico_phrasis_0000418__en-en__flipped,dico_phrasis_0000418,to Syrian refugees,Syria,FORWARD_ENTAILMENT
+dico_phrasis_0000418__en-en__original,dico_phrasis_0000418,Syria,to Syrian refugees,BACKWARD_ENTAILMENT
+dico_phrasis_0000419__en-en__flipped,dico_phrasis_0000419,in Boston Marathon attack,at Boston Marathon,FORWARD_ENTAILMENT
+dico_phrasis_0000419__en-en__original,dico_phrasis_0000419,at Boston Marathon,in Boston Marathon attack,BACKWARD_ENTAILMENT
+dico_phrasis_0000426__en-en__flipped,dico_phrasis_0000426,A black and white cat,A cat,FORWARD_ENTAILMENT
+dico_phrasis_0000426__en-en__original,dico_phrasis_0000426,A cat,A black and white cat,BACKWARD_ENTAILMENT
+dico_phrasis_0000431__en-en__flipped,dico_phrasis_0000431,A young woman,a woman,FORWARD_ENTAILMENT
+dico_phrasis_0000431__en-en__original,dico_phrasis_0000431,a woman,A young woman,BACKWARD_ENTAILMENT
+dico_phrasis_0000436__en-en__flipped,dico_phrasis_0000436,at the city train station,in a station,FORWARD_ENTAILMENT
+dico_phrasis_0000436__en-en__original,dico_phrasis_0000436,in a station,at the city train station,BACKWARD_ENTAILMENT
+dico_phrasis_0000437__en-en__flipped,dico_phrasis_0000437,outside a bookstore,by a shop,FORWARD_ENTAILMENT
+dico_phrasis_0000437__en-en__original,dico_phrasis_0000437,by a shop,outside a bookstore,BACKWARD_ENTAILMENT
+dico_phrasis_0000443__en-en__flipped,dico_phrasis_0000443,of elderly people,of people,FORWARD_ENTAILMENT
+dico_phrasis_0000443__en-en__original,dico_phrasis_0000443,of people,of elderly people,BACKWARD_ENTAILMENT
+dico_phrasis_0000451__en-en__flipped,dico_phrasis_0000451,a young boy,The man,FORWARD_ENTAILMENT
+dico_phrasis_0000451__en-en__original,dico_phrasis_0000451,The man,a young boy,BACKWARD_ENTAILMENT
+dico_phrasis_0000455__en-en__flipped,dico_phrasis_0000455,A pink bicycle,A bicycle,FORWARD_ENTAILMENT
+dico_phrasis_0000455__en-en__original,dico_phrasis_0000455,A bicycle,A pink bicycle,BACKWARD_ENTAILMENT
+dico_phrasis_0000456__en-en__flipped,dico_phrasis_0000456,A green bus,A bus,FORWARD_ENTAILMENT
+dico_phrasis_0000456__en-en__original,dico_phrasis_0000456,A bus,A green bus,BACKWARD_ENTAILMENT
+dico_phrasis_0000459__en-en__flipped,dico_phrasis_0000459,Two young men,Couple guys,FORWARD_ENTAILMENT
+dico_phrasis_0000459__en-en__original,dico_phrasis_0000459,Couple guys,Two young men,BACKWARD_ENTAILMENT
+dico_phrasis_0000472__en-en__flipped,dico_phrasis_0000472,The blue train,The train,FORWARD_ENTAILMENT
+dico_phrasis_0000472__en-en__original,dico_phrasis_0000472,The train,The blue train,BACKWARD_ENTAILMENT
+dico_phrasis_0000486__en-en__flipped,dico_phrasis_0000486,in a classic car,a car,FORWARD_ENTAILMENT
+dico_phrasis_0000486__en-en__original,dico_phrasis_0000486,a car,in a classic car,BACKWARD_ENTAILMENT
+dico_phrasis_0000506__en-en__flipped,dico_phrasis_0000506,A women and a young girl,A woman and child,FORWARD_ENTAILMENT
+dico_phrasis_0000506__en-en__original,dico_phrasis_0000506,A woman and child,A women and a young girl,BACKWARD_ENTAILMENT
+dico_phrasis_0000507__en-en__flipped,dico_phrasis_0000507,on a purple blanket,on a blanket,FORWARD_ENTAILMENT
+dico_phrasis_0000507__en-en__original,dico_phrasis_0000507,on a blanket,on a purple blanket,BACKWARD_ENTAILMENT
+dico_phrasis_0000508__en-en__flipped,dico_phrasis_0000508,Small office space,An office,FORWARD_ENTAILMENT
+dico_phrasis_0000508__en-en__original,dico_phrasis_0000508,An office,Small office space,BACKWARD_ENTAILMENT
+dico_phrasis_0000517__en-en__flipped,dico_phrasis_0000517,A small boy,Boy,FORWARD_ENTAILMENT
+dico_phrasis_0000517__en-en__original,dico_phrasis_0000517,Boy,A small boy,BACKWARD_ENTAILMENT
+dico_phrasis_0000532__en-en__flipped,dico_phrasis_0000532,on train tracks,the tracks,FORWARD_ENTAILMENT
+dico_phrasis_0000532__en-en__original,dico_phrasis_0000532,the tracks,on train tracks,BACKWARD_ENTAILMENT
+dico_phrasis_0000535__en-en__flipped,dico_phrasis_0000535,Red double decker bus,a bus,FORWARD_ENTAILMENT
+dico_phrasis_0000535__en-en__original,dico_phrasis_0000535,a bus,Red double decker bus,BACKWARD_ENTAILMENT
+dico_phrasis_0000536__en-en__flipped,dico_phrasis_0000536,driving down,driving,FORWARD_ENTAILMENT
+dico_phrasis_0000536__en-en__original,dico_phrasis_0000536,driving,driving down,BACKWARD_ENTAILMENT
+dico_phrasis_0000545__en-en__flipped,dico_phrasis_0000545,Two bald eagles,Two Eagles,FORWARD_ENTAILMENT
+dico_phrasis_0000545__en-en__original,dico_phrasis_0000545,Two Eagles,Two bald eagles,BACKWARD_ENTAILMENT
+dico_phrasis_0000558__en-en__flipped,dico_phrasis_0000558,A wooden table,A table,FORWARD_ENTAILMENT
+dico_phrasis_0000558__en-en__original,dico_phrasis_0000558,A table,A wooden table,BACKWARD_ENTAILMENT
+dico_phrasis_0000565__en-en__flipped,dico_phrasis_0000565,Two smiling women,Two women,FORWARD_ENTAILMENT
+dico_phrasis_0000565__en-en__original,dico_phrasis_0000565,Two women,Two smiling women,BACKWARD_ENTAILMENT
+dico_phrasis_0000566__en-en__flipped,dico_phrasis_0000566,of an ostrich face,of an ostrich,FORWARD_ENTAILMENT
+dico_phrasis_0000566__en-en__original,dico_phrasis_0000566,of an ostrich,of an ostrich face,BACKWARD_ENTAILMENT
+dico_phrasis_0000570__en-en__flipped,dico_phrasis_0000570,on tracks,the tracks,FORWARD_ENTAILMENT
+dico_phrasis_0000570__en-en__original,dico_phrasis_0000570,the tracks,on tracks,BACKWARD_ENTAILMENT
+dico_phrasis_0000577__en-en__flipped,dico_phrasis_0000577,of a window,the window,FORWARD_ENTAILMENT
+dico_phrasis_0000577__en-en__original,dico_phrasis_0000577,the window,of a window,BACKWARD_ENTAILMENT
+dico_phrasis_0000579__en-en__flipped,dico_phrasis_0000579,with a white horse,a white horse,FORWARD_ENTAILMENT
+dico_phrasis_0000579__en-en__original,dico_phrasis_0000579,a white horse,with a white horse,BACKWARD_ENTAILMENT
+dico_phrasis_0000584__en-en__flipped,dico_phrasis_0000584,"jeans , a dark bikini top , and a bracelet",with a bracelet a bikini top and jeans,FORWARD_ENTAILMENT
+dico_phrasis_0000584__en-en__original,dico_phrasis_0000584,with a bracelet a bikini top and jeans,"jeans , a dark bikini top , and a bracelet",BACKWARD_ENTAILMENT
+dico_phrasis_0000598__en-en__flipped,dico_phrasis_0000598,Young redheaded man,A young man,FORWARD_ENTAILMENT
+dico_phrasis_0000598__en-en__original,dico_phrasis_0000598,A young man,Young redheaded man,BACKWARD_ENTAILMENT
+dico_phrasis_0000600__en-en__flipped,dico_phrasis_0000600,on a city street,street,FORWARD_ENTAILMENT
+dico_phrasis_0000600__en-en__original,dico_phrasis_0000600,street,on a city street,BACKWARD_ENTAILMENT
+dico_phrasis_0000626__en-en__flipped,dico_phrasis_0000626,of a black and white horse,of a black horse,FORWARD_ENTAILMENT
+dico_phrasis_0000626__en-en__original,dico_phrasis_0000626,of a black horse,of a black and white horse,BACKWARD_ENTAILMENT
+dico_phrasis_0000628__en-en__flipped,dico_phrasis_0000628,A small white plane,A small plane,FORWARD_ENTAILMENT
+dico_phrasis_0000628__en-en__original,dico_phrasis_0000628,A small plane,A small white plane,BACKWARD_ENTAILMENT
+dico_phrasis_0000638__en-en__flipped,dico_phrasis_0000638,to repeal,revokes,EQUIVALENCE
+dico_phrasis_0000638__en-en__original,dico_phrasis_0000638,revokes,to repeal,EQUIVALENCE
+dico_phrasis_0000642__en-en__flipped,dico_phrasis_0000642,Ukraine protesters,Ukrainian protesters,EQUIVALENCE
+dico_phrasis_0000642__en-en__original,dico_phrasis_0000642,Ukrainian protesters,Ukraine protesters,EQUIVALENCE
+dico_phrasis_0000646__en-en__flipped,dico_phrasis_0000646,S. Korean president,South Korean President,EQUIVALENCE
+dico_phrasis_0000646__en-en__original,dico_phrasis_0000646,South Korean President,S. Korean president,EQUIVALENCE
+dico_phrasis_0000649__en-en__flipped,dico_phrasis_0000649,holds,to hold,EQUIVALENCE
+dico_phrasis_0000649__en-en__original,dico_phrasis_0000649,to hold,holds,EQUIVALENCE
+dico_phrasis_0000655__en-en__flipped,dico_phrasis_0000655,over attack,concerning the attack,EQUIVALENCE
+dico_phrasis_0000655__en-en__original,dico_phrasis_0000655,concerning the attack,over attack,EQUIVALENCE
+dico_phrasis_0000664__en-en__flipped,dico_phrasis_0000664,off disputed islands,off the contested islands,EQUIVALENCE
+dico_phrasis_0000664__en-en__original,dico_phrasis_0000664,off the contested islands,off disputed islands,EQUIVALENCE
+dico_phrasis_0000678__en-en__flipped,dico_phrasis_0000678,of ' breakthrough ' guided missile,a guided missile described as a breakthrough,EQUIVALENCE
+dico_phrasis_0000678__en-en__original,dico_phrasis_0000678,a guided missile described as a breakthrough,of ' breakthrough ' guided missile,EQUIVALENCE
+dico_phrasis_0000686__en-en__flipped,dico_phrasis_0000686,after fire breaks out in Moscow Metro,in Moscow metro fire,EQUIVALENCE
+dico_phrasis_0000686__en-en__original,dico_phrasis_0000686,in Moscow metro fire,after fire breaks out in Moscow Metro,EQUIVALENCE
+dico_phrasis_0000687__en-en__flipped,dico_phrasis_0000687,for mass rally,for mass march,EQUIVALENCE
+dico_phrasis_0000687__en-en__original,dico_phrasis_0000687,for mass march,for mass rally,EQUIVALENCE
+dico_phrasis_0000691__en-en__flipped,dico_phrasis_0000691,Nobel laureate Doris Lessing,Nobel author Doris Lessing,EQUIVALENCE
+dico_phrasis_0000691__en-en__original,dico_phrasis_0000691,Nobel author Doris Lessing,Nobel laureate Doris Lessing,EQUIVALENCE
+dico_phrasis_0000695__en-en__flipped,dico_phrasis_0000695,"Australia's premier, Kevin Rudd",Australian PM Kevin Rudd,EQUIVALENCE
+dico_phrasis_0000695__en-en__original,dico_phrasis_0000695,Australian PM Kevin Rudd,"Australia's premier, Kevin Rudd",EQUIVALENCE
+dico_phrasis_0000703__en-en__flipped,dico_phrasis_0000703,hands back,returns,EQUIVALENCE
+dico_phrasis_0000703__en-en__original,dico_phrasis_0000703,returns,hands back,EQUIVALENCE
+dico_phrasis_0000706__en-en__flipped,dico_phrasis_0000706,for apostasy,on grounds of renouncing one's religion,EQUIVALENCE
+dico_phrasis_0000706__en-en__original,dico_phrasis_0000706,on grounds of renouncing one's religion,for apostasy,EQUIVALENCE
+dico_phrasis_0000727__en-en__flipped,dico_phrasis_0000727,is holding,keeping hold of,EQUIVALENCE
+dico_phrasis_0000727__en-en__original,dico_phrasis_0000727,keeping hold of,is holding,EQUIVALENCE
+dico_phrasis_0000737__en-en__flipped,dico_phrasis_0000737,is wearing,dressed in,EQUIVALENCE
+dico_phrasis_0000737__en-en__original,dico_phrasis_0000737,dressed in,is wearing,EQUIVALENCE
+dico_phrasis_0000745__en-en__flipped,dico_phrasis_0000745,is running quickly,sprints,EQUIVALENCE
+dico_phrasis_0000745__en-en__original,dico_phrasis_0000745,sprints,is running quickly,EQUIVALENCE
+dico_phrasis_0000767__en-en__flipped,dico_phrasis_0000767,is bounding,leaping in long bounds,EQUIVALENCE
+dico_phrasis_0000767__en-en__original,dico_phrasis_0000767,leaping in long bounds,is bounding,EQUIVALENCE
+dico_phrasis_0000780__en-en__flipped,dico_phrasis_0000780,are playing,play,EQUIVALENCE
+dico_phrasis_0000780__en-en__original,dico_phrasis_0000780,play,are playing,EQUIVALENCE
+dico_phrasis_0000794__en-en__flipped,dico_phrasis_0000794,Woman and dog,an adult female accompanied by a dog,EQUIVALENCE
+dico_phrasis_0000794__en-en__original,dico_phrasis_0000794,an adult female accompanied by a dog,Woman and dog,EQUIVALENCE
+dico_phrasis_0000797__en-en__flipped,dico_phrasis_0000797,A black and white dog,the canine with black-and-white fur,EQUIVALENCE
+dico_phrasis_0000797__en-en__original,dico_phrasis_0000797,the canine with black-and-white fur,A black and white dog,EQUIVALENCE
+dico_phrasis_0000799__en-en__flipped,dico_phrasis_0000799,at the beach,by the seaside,EQUIVALENCE
+dico_phrasis_0000799__en-en__original,dico_phrasis_0000799,by the seaside,at the beach,EQUIVALENCE
+dico_phrasis_0000800__en-en__flipped,dico_phrasis_0000800,A black and white dog,a canine with black-and-white fur,EQUIVALENCE
+dico_phrasis_0000800__en-en__original,dico_phrasis_0000800,a canine with black-and-white fur,A black and white dog,EQUIVALENCE
+dico_phrasis_0000814__en-en__flipped,dico_phrasis_0000814,in a batman costume,in a batman suit,EQUIVALENCE
+dico_phrasis_0000814__en-en__original,dico_phrasis_0000814,in a batman suit,in a batman costume,EQUIVALENCE
+dico_phrasis_0000821__en-en__flipped,dico_phrasis_0000821,leaping away from,is jumping off,EQUIVALENCE
+dico_phrasis_0000821__en-en__original,dico_phrasis_0000821,is jumping off,leaping away from,EQUIVALENCE
+dico_phrasis_0000823__en-en__flipped,dico_phrasis_0000823,atop the grassy ground,on the grass,EQUIVALENCE
+dico_phrasis_0000823__en-en__original,dico_phrasis_0000823,on the grass,atop the grassy ground,EQUIVALENCE
+dico_phrasis_0000827__en-en__flipped,dico_phrasis_0000827,to see,watching,EQUIVALENCE
+dico_phrasis_0000827__en-en__original,dico_phrasis_0000827,watching,to see,EQUIVALENCE
+dico_phrasis_0000828__en-en__flipped,dico_phrasis_0000828,stand,are standing,EQUIVALENCE
+dico_phrasis_0000828__en-en__original,dico_phrasis_0000828,are standing,stand,EQUIVALENCE
+dico_phrasis_0000829__en-en__flipped,dico_phrasis_0000829,in the backgroud,behind them,EQUIVALENCE
+dico_phrasis_0000829__en-en__original,dico_phrasis_0000829,behind them,in the backgroud,EQUIVALENCE
+dico_phrasis_0000834__en-en__flipped,dico_phrasis_0000834,is trying,attempting,EQUIVALENCE
+dico_phrasis_0000834__en-en__original,dico_phrasis_0000834,attempting,is trying,EQUIVALENCE
+dico_phrasis_0000840__en-en__flipped,dico_phrasis_0000840,The boy,the male child,EQUIVALENCE
+dico_phrasis_0000840__en-en__original,dico_phrasis_0000840,the male child,The boy,EQUIVALENCE
+dico_phrasis_0000843__en-en__flipped,dico_phrasis_0000843,A bunch,A crowd,EQUIVALENCE
+dico_phrasis_0000843__en-en__original,dico_phrasis_0000843,A crowd,A bunch,EQUIVALENCE
+dico_phrasis_0000850__en-en__flipped,dico_phrasis_0000850,upon the grassy ground,in the grass,EQUIVALENCE
+dico_phrasis_0000850__en-en__original,dico_phrasis_0000850,in the grass,upon the grassy ground,EQUIVALENCE
+dico_phrasis_0000856__en-en__flipped,dico_phrasis_0000856,like the Union Jack,resembling the British national flag,EQUIVALENCE
+dico_phrasis_0000856__en-en__original,dico_phrasis_0000856,resembling the British national flag,like the Union Jack,EQUIVALENCE
+dico_phrasis_0000861__en-en__flipped,dico_phrasis_0000861,At Olympics,at the Olympic Games,EQUIVALENCE
+dico_phrasis_0000861__en-en__original,dico_phrasis_0000861,at the Olympic Games,At Olympics,EQUIVALENCE
+dico_phrasis_0000871__en-en__flipped,dico_phrasis_0000871,Lance Armstrong in biopic,a biographical film about Lance Armstrong,EQUIVALENCE
+dico_phrasis_0000871__en-en__original,dico_phrasis_0000871,a biographical film about Lance Armstrong,Lance Armstrong in biopic,EQUIVALENCE
+dico_phrasis_0000880__en-en__flipped,dico_phrasis_0000880,Bangladesh building-collapse,the collapse of a building in Bangladesh,EQUIVALENCE
+dico_phrasis_0000880__en-en__original,dico_phrasis_0000880,the collapse of a building in Bangladesh,Bangladesh building-collapse,EQUIVALENCE
+dico_phrasis_0000888__en-en__flipped,dico_phrasis_0000888,India 's Modi,Narendra Modi,EQUIVALENCE
+dico_phrasis_0000888__en-en__original,dico_phrasis_0000888,Narendra Modi,India 's Modi,EQUIVALENCE
+dico_phrasis_0000889__en-en__flipped,dico_phrasis_0000889,on lifting ban,on admitting,EQUIVALENCE
+dico_phrasis_0000889__en-en__original,dico_phrasis_0000889,on admitting,on lifting ban,EQUIVALENCE
+dico_phrasis_0000909__en-en__flipped,dico_phrasis_0000909,in Canadian train wreck,in Canada train disaster,EQUIVALENCE
+dico_phrasis_0000909__en-en__original,dico_phrasis_0000909,in Canada train disaster,in Canadian train wreck,EQUIVALENCE
+dico_phrasis_0000912__en-en__flipped,dico_phrasis_0000912,work,is working,EQUIVALENCE
+dico_phrasis_0000912__en-en__original,dico_phrasis_0000912,is working,work,EQUIVALENCE
+dico_phrasis_0000935__en-en__flipped,dico_phrasis_0000935,Iran President Hassan Rouhani,Iran leader Rouhani,EQUIVALENCE
+dico_phrasis_0000935__en-en__original,dico_phrasis_0000935,Iran leader Rouhani,Iran President Hassan Rouhani,EQUIVALENCE
+dico_phrasis_0000938__en-en__flipped,dico_phrasis_0000938,questioned,faces questions,EQUIVALENCE
+dico_phrasis_0000938__en-en__original,dico_phrasis_0000938,faces questions,questioned,EQUIVALENCE
+dico_phrasis_0000940__en-en__flipped,dico_phrasis_0000940,to get married,for marriage,EQUIVALENCE
+dico_phrasis_0000940__en-en__original,dico_phrasis_0000940,for marriage,to get married,EQUIVALENCE
+dico_phrasis_0000949__en-en__flipped,dico_phrasis_0000949,South Africa 's Nelson Mandela,South African icon Nelson Mandela,EQUIVALENCE
+dico_phrasis_0000949__en-en__original,dico_phrasis_0000949,South African icon Nelson Mandela,South Africa 's Nelson Mandela,EQUIVALENCE
+dico_phrasis_0000956__en-en__flipped,dico_phrasis_0000956,Kenya SC,Kenya Supreme Court,EQUIVALENCE
+dico_phrasis_0000956__en-en__original,dico_phrasis_0000956,Kenya Supreme Court,Kenya SC,EQUIVALENCE
+dico_phrasis_0000962__en-en__flipped,dico_phrasis_0000962,Boston bomb suspect,Boston bombing suspect,EQUIVALENCE
+dico_phrasis_0000962__en-en__original,dico_phrasis_0000962,Boston bombing suspect,Boston bomb suspect,EQUIVALENCE
+dico_phrasis_0000973__en-en__flipped,dico_phrasis_0000973,in Indonesian volcanic eruption,by Indonesia volcano eruption,EQUIVALENCE
+dico_phrasis_0000973__en-en__original,dico_phrasis_0000973,by Indonesia volcano eruption,in Indonesian volcanic eruption,EQUIVALENCE
+dico_phrasis_0000978__en-en__flipped,dico_phrasis_0000978,US drone strike,Suspected U.S. drone strike,EQUIVALENCE
+dico_phrasis_0000978__en-en__original,dico_phrasis_0000978,Suspected U.S. drone strike,US drone strike,EQUIVALENCE
+dico_phrasis_0000998__en-en__flipped,dico_phrasis_0000998,on Mohamed Morsi supporters,on Morsi Supporters,EQUIVALENCE
+dico_phrasis_0000998__en-en__original,dico_phrasis_0000998,on Morsi Supporters,on Mohamed Morsi supporters,EQUIVALENCE
+dico_phrasis_0001004__en-en__flipped,dico_phrasis_0001004,on protesters,amid protests,EQUIVALENCE
+dico_phrasis_0001004__en-en__original,dico_phrasis_0001004,amid protests,on protesters,EQUIVALENCE
+dico_phrasis_0001017__en-en__flipped,dico_phrasis_0001017,Jesse Jackson Jr. together with his spouse,Jesse Jackson Jr. and wife,EQUIVALENCE
+dico_phrasis_0001017__en-en__original,dico_phrasis_0001017,Jesse Jackson Jr. and wife,Jesse Jackson Jr. together with his spouse,EQUIVALENCE
+dico_phrasis_0001024__en-en__flipped,dico_phrasis_0001024,from gunshot,from shot,EQUIVALENCE
+dico_phrasis_0001024__en-en__original,dico_phrasis_0001024,from shot,from gunshot,EQUIVALENCE
+dico_phrasis_0001041__en-en__flipped,dico_phrasis_0001041,to talks,to negotiations,EQUIVALENCE
+dico_phrasis_0001041__en-en__original,dico_phrasis_0001041,to negotiations,to talks,EQUIVALENCE
+dico_phrasis_0001045__en-en__flipped,dico_phrasis_0001045,Pope Francis,Francis,EQUIVALENCE
+dico_phrasis_0001045__en-en__original,dico_phrasis_0001045,Francis,Pope Francis,EQUIVALENCE
+dico_phrasis_0001053__en-en__flipped,dico_phrasis_0001053,shattered Pakistan region,shattered Pak region,EQUIVALENCE
+dico_phrasis_0001053__en-en__original,dico_phrasis_0001053,shattered Pak region,shattered Pakistan region,EQUIVALENCE
+dico_phrasis_0001054__en-en__flipped,dico_phrasis_0001054,"Designer , Socialite Lilly Pulitzer",Fashion designer Lilly Pulitzer,EQUIVALENCE
+dico_phrasis_0001054__en-en__original,dico_phrasis_0001054,Fashion designer Lilly Pulitzer,"Designer , Socialite Lilly Pulitzer",EQUIVALENCE
+dico_phrasis_0001074__en-en__flipped,dico_phrasis_0001074,within the city of Bethlehem,in Bethlehem,EQUIVALENCE
+dico_phrasis_0001074__en-en__original,dico_phrasis_0001074,in Bethlehem,within the city of Bethlehem,EQUIVALENCE
+dico_phrasis_0001076__en-en__flipped,dico_phrasis_0001076,visit,to go and see,EQUIVALENCE
+dico_phrasis_0001076__en-en__original,dico_phrasis_0001076,to go and see,visit,EQUIVALENCE
+dico_phrasis_0001093__en-en__flipped,dico_phrasis_0001093,in a pasture,within grazing land,EQUIVALENCE
+dico_phrasis_0001093__en-en__original,dico_phrasis_0001093,within grazing land,in a pasture,EQUIVALENCE
+dico_phrasis_0001107__en-en__flipped,dico_phrasis_0001107,with infant,with a baby,EQUIVALENCE
+dico_phrasis_0001107__en-en__original,dico_phrasis_0001107,with a baby,with infant,EQUIVALENCE
+dico_phrasis_0001108__en-en__flipped,dico_phrasis_0001108,on chair,seated on a chair,EQUIVALENCE
+dico_phrasis_0001108__en-en__original,dico_phrasis_0001108,seated on a chair,on chair,EQUIVALENCE
+dico_phrasis_0001110__en-en__flipped,dico_phrasis_0001110,Red and white plane,an aircraft painted red and white,EQUIVALENCE
+dico_phrasis_0001110__en-en__original,dico_phrasis_0001110,an aircraft painted red and white,Red and white plane,EQUIVALENCE
+dico_phrasis_0001119__en-en__flipped,dico_phrasis_0001119,of the animal's enclosure,of its cage,EQUIVALENCE
+dico_phrasis_0001119__en-en__original,dico_phrasis_0001119,of its cage,of the animal's enclosure,EQUIVALENCE
+dico_phrasis_0001140__en-en__flipped,dico_phrasis_0001140,inside a cooking area,in the kitchen,EQUIVALENCE
+dico_phrasis_0001140__en-en__original,dico_phrasis_0001140,in the kitchen,inside a cooking area,EQUIVALENCE
+dico_phrasis_0001157__en-en__flipped,dico_phrasis_0001157,Blue bird,a bird with blue plumage,EQUIVALENCE
+dico_phrasis_0001157__en-en__original,dico_phrasis_0001157,a bird with blue plumage,Blue bird,EQUIVALENCE
+dico_phrasis_0001158__en-en__flipped,dico_phrasis_0001158,in a field,in a plain,EQUIVALENCE
+dico_phrasis_0001158__en-en__original,dico_phrasis_0001158,in a plain,in a field,EQUIVALENCE
+dico_phrasis_0001180__en-en__flipped,dico_phrasis_0001180,is riding,traveling while mounted,EQUIVALENCE
+dico_phrasis_0001180__en-en__original,dico_phrasis_0001180,traveling while mounted,is riding,EQUIVALENCE
+dico_phrasis_0001183__en-en__flipped,dico_phrasis_0001183,the rail passenger vehicle,The train,EQUIVALENCE
+dico_phrasis_0001183__en-en__original,dico_phrasis_0001183,The train,the rail passenger vehicle,EQUIVALENCE
+dico_phrasis_0001212__en-en__flipped,dico_phrasis_0001212,Messy computer desk,Very crowded office desk,EQUIVALENCE
+dico_phrasis_0001212__en-en__original,dico_phrasis_0001212,Very crowded office desk,Messy computer desk,EQUIVALENCE
+dico_phrasis_0001226__en-en__flipped,dico_phrasis_0001226,in the center,within the middle,EQUIVALENCE
+dico_phrasis_0001226__en-en__original,dico_phrasis_0001226,within the middle,in the center,EQUIVALENCE
+dico_phrasis_0001234__en-en__flipped,dico_phrasis_0001234,driving quickly,racing,EQUIVALENCE
+dico_phrasis_0001234__en-en__original,dico_phrasis_0001234,racing,driving quickly,EQUIVALENCE
+dico_phrasis_0001238__en-en__flipped,dico_phrasis_0001238,on a metal bar,on a metal band,EQUIVALENCE
+dico_phrasis_0001238__en-en__original,dico_phrasis_0001238,on a metal band,on a metal bar,EQUIVALENCE
+dico_phrasis_0001245__en-en__flipped,dico_phrasis_0001245,are parked,stationary after parking,EQUIVALENCE
+dico_phrasis_0001245__en-en__original,dico_phrasis_0001245,stationary after parking,are parked,EQUIVALENCE
+dico_phrasis_0001251__en-en__flipped,dico_phrasis_0001251,moving through the air,is flying,EQUIVALENCE
+dico_phrasis_0001251__en-en__original,dico_phrasis_0001251,is flying,moving through the air,EQUIVALENCE
+dico_phrasis_0001259__en-en__flipped,dico_phrasis_0001259,is standing,maintaining an upright stance,EQUIVALENCE
+dico_phrasis_0001259__en-en__original,dico_phrasis_0001259,maintaining an upright stance,is standing,EQUIVALENCE
+dico_phrasis_0001262__en-en__flipped,dico_phrasis_0001262,The train,the rail conveyance,EQUIVALENCE
+dico_phrasis_0001262__en-en__original,dico_phrasis_0001262,the rail conveyance,The train,EQUIVALENCE
+dico_phrasis_0001272__en-en__flipped,dico_phrasis_0001272,A man,A guy,EQUIVALENCE
+dico_phrasis_0001272__en-en__original,dico_phrasis_0001272,A guy,A man,EQUIVALENCE
+dico_phrasis_0001276__en-en__flipped,dico_phrasis_0001276,are perched,resting on elevated spots,EQUIVALENCE
+dico_phrasis_0001276__en-en__original,dico_phrasis_0001276,resting on elevated spots,are perched,EQUIVALENCE
+dico_phrasis_0001278__en-en__flipped,dico_phrasis_0001278,An aeromexico silver plane,A silver AreoMexico Jet Liner,EQUIVALENCE
+dico_phrasis_0001278__en-en__original,dico_phrasis_0001278,A silver AreoMexico Jet Liner,An aeromexico silver plane,EQUIVALENCE
+dico_phrasis_0001285__en-en__flipped,dico_phrasis_0001285,is peeking out,peaks out,EQUIVALENCE
+dico_phrasis_0001285__en-en__original,dico_phrasis_0001285,peaks out,is peeking out,EQUIVALENCE
+dico_phrasis_0001289__en-en__flipped,dico_phrasis_0001289,at a building site,at a construction site,EQUIVALENCE
+dico_phrasis_0001289__en-en__original,dico_phrasis_0001289,at a construction site,at a building site,EQUIVALENCE
+dico_phrasis_0001292__en-en__flipped,dico_phrasis_0001292,in front of a ferris wheel,with a ferris wheel behind it,EQUIVALENCE
+dico_phrasis_0001292__en-en__original,dico_phrasis_0001292,with a ferris wheel behind it,in front of a ferris wheel,EQUIVALENCE
+dico_phrasis_0001295__en-en__flipped,dico_phrasis_0001295,shearing,are sheering,EQUIVALENCE
+dico_phrasis_0001295__en-en__original,dico_phrasis_0001295,are sheering,shearing,EQUIVALENCE
+dico_phrasis_0001305__en-en__flipped,dico_phrasis_0001305,sitting,are seated,EQUIVALENCE
+dico_phrasis_0001305__en-en__original,dico_phrasis_0001305,are seated,sitting,EQUIVALENCE
+dico_phrasis_0001326__en-en__flipped,dico_phrasis_0001326,in Ukraine,in east Ukraine,BACKWARD_ENTAILMENT
+dico_phrasis_0001326__en-en__original,dico_phrasis_0001326,in east Ukraine,in Ukraine,FORWARD_ENTAILMENT
+dico_phrasis_0001329__en-en__flipped,dico_phrasis_0001329,talks,expert nuclear talks,BACKWARD_ENTAILMENT
+dico_phrasis_0001329__en-en__original,dico_phrasis_0001329,expert nuclear talks,talks,FORWARD_ENTAILMENT
+dico_phrasis_0001332__en-en__flipped,dico_phrasis_0001332,Surprise Visit,In surprise visit,BACKWARD_ENTAILMENT
+dico_phrasis_0001332__en-en__original,dico_phrasis_0001332,In surprise visit,Surprise Visit,FORWARD_ENTAILMENT
+dico_phrasis_0001336__en-en__flipped,dico_phrasis_0001336,plane,Ukrainian plane,BACKWARD_ENTAILMENT
+dico_phrasis_0001336__en-en__original,dico_phrasis_0001336,Ukrainian plane,plane,FORWARD_ENTAILMENT
+dico_phrasis_0001344__en-en__flipped,dico_phrasis_0001344,San Diego Mayor,San Diego Mayor Bob Filner,BACKWARD_ENTAILMENT
+dico_phrasis_0001344__en-en__original,dico_phrasis_0001344,San Diego Mayor Bob Filner,San Diego Mayor,FORWARD_ENTAILMENT
+dico_phrasis_0001345__en-en__flipped,dico_phrasis_0001345,Japan,northeastern Japan,BACKWARD_ENTAILMENT
+dico_phrasis_0001345__en-en__original,dico_phrasis_0001345,northeastern Japan,Japan,FORWARD_ENTAILMENT
+dico_phrasis_0001354__en-en__flipped,dico_phrasis_0001354,to Juncker,over Juncker appointment,BACKWARD_ENTAILMENT
+dico_phrasis_0001354__en-en__original,dico_phrasis_0001354,over Juncker appointment,to Juncker,FORWARD_ENTAILMENT
+dico_phrasis_0001356__en-en__flipped,dico_phrasis_0001356,Israeli air strike,Israeli war jet strikes,BACKWARD_ENTAILMENT
+dico_phrasis_0001356__en-en__original,dico_phrasis_0001356,Israeli war jet strikes,Israeli air strike,FORWARD_ENTAILMENT
+dico_phrasis_0001365__en-en__flipped,dico_phrasis_0001365,26 Palestinian Prisoners,Palestinian prisoners,BACKWARD_ENTAILMENT
+dico_phrasis_0001365__en-en__original,dico_phrasis_0001365,Palestinian prisoners,26 Palestinian Prisoners,FORWARD_ENTAILMENT
+dico_phrasis_0001375__en-en__flipped,dico_phrasis_0001375,Vodafone UK chief,Vodafone UK chief Guy Laurence,BACKWARD_ENTAILMENT
+dico_phrasis_0001375__en-en__original,dico_phrasis_0001375,Vodafone UK chief Guy Laurence,Vodafone UK chief,FORWARD_ENTAILMENT
+dico_phrasis_0001377__en-en__flipped,dico_phrasis_0001377,resign,of resignation,BACKWARD_ENTAILMENT
+dico_phrasis_0001377__en-en__original,dico_phrasis_0001377,of resignation,resign,FORWARD_ENTAILMENT
+dico_phrasis_0001383__en-en__flipped,dico_phrasis_0001383,Spanish train driver,Driver of crashed Spanish train,BACKWARD_ENTAILMENT
+dico_phrasis_0001383__en-en__original,dico_phrasis_0001383,Driver of crashed Spanish train,Spanish train driver,FORWARD_ENTAILMENT
+dico_phrasis_0001384__en-en__flipped,dico_phrasis_0001384,in ferry trial,in South Korea ferry trial,BACKWARD_ENTAILMENT
+dico_phrasis_0001384__en-en__original,dico_phrasis_0001384,in South Korea ferry trial,in ferry trial,FORWARD_ENTAILMENT
+dico_phrasis_0001389__en-en__flipped,dico_phrasis_0001389,Egypt Islamists,Egypt 's bruised Islamists,BACKWARD_ENTAILMENT
+dico_phrasis_0001389__en-en__original,dico_phrasis_0001389,Egypt 's bruised Islamists,Egypt Islamists,FORWARD_ENTAILMENT
+dico_phrasis_0001390__en-en__flipped,dico_phrasis_0001390,in Egypt,in Egypt clashes,BACKWARD_ENTAILMENT
+dico_phrasis_0001390__en-en__original,dico_phrasis_0001390,in Egypt clashes,in Egypt,FORWARD_ENTAILMENT
+dico_phrasis_0001393__en-en__flipped,dico_phrasis_0001393,Former Pakistan army chief,Fromer Pakistani army chief Musharraf,BACKWARD_ENTAILMENT
+dico_phrasis_0001393__en-en__original,dico_phrasis_0001393,Fromer Pakistani army chief Musharraf,Former Pakistan army chief,FORWARD_ENTAILMENT
+dico_phrasis_0001399__en-en__flipped,dico_phrasis_0001399,Ukraine,Ukraine talks,BACKWARD_ENTAILMENT
+dico_phrasis_0001399__en-en__original,dico_phrasis_0001399,Ukraine talks,Ukraine,FORWARD_ENTAILMENT
+dico_phrasis_0001403__en-en__flipped,dico_phrasis_0001403,Egypt,in Cairo,BACKWARD_ENTAILMENT
+dico_phrasis_0001403__en-en__original,dico_phrasis_0001403,in Cairo,Egypt,FORWARD_ENTAILMENT
+dico_phrasis_0001412__en-en__flipped,dico_phrasis_0001412,kidnapped girls,abducted schoolgirls,BACKWARD_ENTAILMENT
+dico_phrasis_0001412__en-en__original,dico_phrasis_0001412,abducted schoolgirls,kidnapped girls,FORWARD_ENTAILMENT
+dico_phrasis_0001417__en-en__flipped,dico_phrasis_0001417,to Pacific,to the Pacific Coast,BACKWARD_ENTAILMENT
+dico_phrasis_0001417__en-en__original,dico_phrasis_0001417,to the Pacific Coast,to Pacific,FORWARD_ENTAILMENT
+dico_phrasis_0001429__en-en__flipped,dico_phrasis_0001429,watch,is looking up with detail,BACKWARD_ENTAILMENT
+dico_phrasis_0001429__en-en__original,dico_phrasis_0001429,is looking up with detail,watch,FORWARD_ENTAILMENT
+dico_phrasis_0001432__en-en__flipped,dico_phrasis_0001432,in a glass structure,in an outdoor glass structure,BACKWARD_ENTAILMENT
+dico_phrasis_0001432__en-en__original,dico_phrasis_0001432,in an outdoor glass structure,in a glass structure,FORWARD_ENTAILMENT
+dico_phrasis_0001434__en-en__flipped,dico_phrasis_0001434,along a track element,above a truck ramp,BACKWARD_ENTAILMENT
+dico_phrasis_0001434__en-en__original,dico_phrasis_0001434,above a truck ramp,along a track element,FORWARD_ENTAILMENT
+dico_phrasis_0001436__en-en__flipped,dico_phrasis_0001436,two boys,into two boys,BACKWARD_ENTAILMENT
+dico_phrasis_0001436__en-en__original,dico_phrasis_0001436,into two boys,two boys,FORWARD_ENTAILMENT
+dico_phrasis_0001438__en-en__flipped,dico_phrasis_0001438,A brown dog,Light brown dog,BACKWARD_ENTAILMENT
+dico_phrasis_0001438__en-en__original,dico_phrasis_0001438,Light brown dog,A brown dog,FORWARD_ENTAILMENT
+dico_phrasis_0001440__en-en__flipped,dico_phrasis_0001440,climbs,climbs up,BACKWARD_ENTAILMENT
+dico_phrasis_0001440__en-en__original,dico_phrasis_0001440,climbs up,climbs,FORWARD_ENTAILMENT
+dico_phrasis_0001445__en-en__flipped,dico_phrasis_0001445,The man,Two constructions workers,BACKWARD_ENTAILMENT
+dico_phrasis_0001445__en-en__original,dico_phrasis_0001445,Two constructions workers,The man,FORWARD_ENTAILMENT
+dico_phrasis_0001448__en-en__flipped,dico_phrasis_0001448,tongue,with it's tongue,BACKWARD_ENTAILMENT
+dico_phrasis_0001448__en-en__original,dico_phrasis_0001448,with it's tongue,tongue,FORWARD_ENTAILMENT
+dico_phrasis_0001462__en-en__flipped,dico_phrasis_0001462,A man,A shirtless man,BACKWARD_ENTAILMENT
+dico_phrasis_0001462__en-en__original,dico_phrasis_0001462,A shirtless man,A man,FORWARD_ENTAILMENT
+dico_phrasis_0001464__en-en__flipped,dico_phrasis_0001464,to the side,to the left,BACKWARD_ENTAILMENT
+dico_phrasis_0001464__en-en__original,dico_phrasis_0001464,to the left,to the side,FORWARD_ENTAILMENT
+dico_phrasis_0001466__en-en__flipped,dico_phrasis_0001466,in a towel,under a wet towel,BACKWARD_ENTAILMENT
+dico_phrasis_0001466__en-en__original,dico_phrasis_0001466,under a wet towel,in a towel,FORWARD_ENTAILMENT
+dico_phrasis_0001478__en-en__flipped,dico_phrasis_0001478,jumps,is jumping up,BACKWARD_ENTAILMENT
+dico_phrasis_0001478__en-en__original,dico_phrasis_0001478,is jumping up,jumps,FORWARD_ENTAILMENT
+dico_phrasis_0001480__en-en__flipped,dico_phrasis_0001480,A black dog,A black and grey dog,BACKWARD_ENTAILMENT
+dico_phrasis_0001480__en-en__original,dico_phrasis_0001480,A black and grey dog,A black dog,FORWARD_ENTAILMENT
+dico_phrasis_0001489__en-en__flipped,dico_phrasis_0001489,play,are playing fetch,BACKWARD_ENTAILMENT
+dico_phrasis_0001489__en-en__original,dico_phrasis_0001489,are playing fetch,play,FORWARD_ENTAILMENT
+dico_phrasis_0001492__en-en__flipped,dico_phrasis_0001492,beside the beach,on the sandy beach,BACKWARD_ENTAILMENT
+dico_phrasis_0001492__en-en__original,dico_phrasis_0001492,on the sandy beach,beside the beach,FORWARD_ENTAILMENT
+dico_phrasis_0001497__en-en__flipped,dico_phrasis_0001497,Two men,Two older men,BACKWARD_ENTAILMENT
+dico_phrasis_0001497__en-en__original,dico_phrasis_0001497,Two older men,Two men,FORWARD_ENTAILMENT
+dico_phrasis_0001510__en-en__flipped,dico_phrasis_0001510,four children,All these children,BACKWARD_ENTAILMENT
+dico_phrasis_0001510__en-en__original,dico_phrasis_0001510,All these children,four children,FORWARD_ENTAILMENT
+dico_phrasis_0001514__en-en__flipped,dico_phrasis_0001514,Four happy people,All people laugh,BACKWARD_ENTAILMENT
+dico_phrasis_0001514__en-en__original,dico_phrasis_0001514,All people laugh,Four happy people,FORWARD_ENTAILMENT
+dico_phrasis_0001528__en-en__flipped,dico_phrasis_0001528,in pigtails,with blonde pigtails,BACKWARD_ENTAILMENT
+dico_phrasis_0001528__en-en__original,dico_phrasis_0001528,with blonde pigtails,in pigtails,FORWARD_ENTAILMENT
+dico_phrasis_0001532__en-en__flipped,dico_phrasis_0001532,A policeman,toward a policeman,BACKWARD_ENTAILMENT
+dico_phrasis_0001532__en-en__original,dico_phrasis_0001532,toward a policeman,A policeman,FORWARD_ENTAILMENT
+dico_phrasis_0001558__en-en__flipped,dico_phrasis_0001558,Bradley Cooper,Bradley Cooper and JJ Abrams,BACKWARD_ENTAILMENT
+dico_phrasis_0001558__en-en__original,dico_phrasis_0001558,Bradley Cooper and JJ Abrams,Bradley Cooper,FORWARD_ENTAILMENT
+dico_phrasis_0001560__en-en__flipped,dico_phrasis_0001560,election boycott,to boycott general election,BACKWARD_ENTAILMENT
+dico_phrasis_0001560__en-en__original,dico_phrasis_0001560,to boycott general election,election boycott,FORWARD_ENTAILMENT
+dico_phrasis_0001569__en-en__flipped,dico_phrasis_0001569,Indian rape victim,India gang-rape victim,BACKWARD_ENTAILMENT
+dico_phrasis_0001569__en-en__original,dico_phrasis_0001569,India gang-rape victim,Indian rape victim,FORWARD_ENTAILMENT
+dico_phrasis_0001587__en-en__flipped,dico_phrasis_0001587,into pub,into Scottish pub,BACKWARD_ENTAILMENT
+dico_phrasis_0001587__en-en__original,dico_phrasis_0001587,into Scottish pub,into pub,FORWARD_ENTAILMENT
+dico_phrasis_0001607__en-en__flipped,dico_phrasis_0001607,from Libyan jail,from Libya 's al-Kweifiya prison,BACKWARD_ENTAILMENT
+dico_phrasis_0001607__en-en__original,dico_phrasis_0001607,from Libya 's al-Kweifiya prison,from Libyan jail,FORWARD_ENTAILMENT
+dico_phrasis_0001609__en-en__flipped,dico_phrasis_0001609,Thirty Dead,Thirty-Seven Dead,BACKWARD_ENTAILMENT
+dico_phrasis_0001609__en-en__original,dico_phrasis_0001609,Thirty-Seven Dead,Thirty Dead,FORWARD_ENTAILMENT
+dico_phrasis_0001624__en-en__flipped,dico_phrasis_0001624,to lure investors,to lure Gulf investors,BACKWARD_ENTAILMENT
+dico_phrasis_0001624__en-en__original,dico_phrasis_0001624,to lure Gulf investors,to lure investors,FORWARD_ENTAILMENT
+dico_phrasis_0001636__en-en__flipped,dico_phrasis_0001636,Channel swimmer,English Channel swimmer,BACKWARD_ENTAILMENT
+dico_phrasis_0001636__en-en__original,dico_phrasis_0001636,English Channel swimmer,Channel swimmer,FORWARD_ENTAILMENT
+dico_phrasis_0001639__en-en__flipped,dico_phrasis_0001639,Six dead,among 14 killed,BACKWARD_ENTAILMENT
+dico_phrasis_0001639__en-en__original,dico_phrasis_0001639,among 14 killed,Six dead,FORWARD_ENTAILMENT
+dico_phrasis_0001649__en-en__flipped,dico_phrasis_0001649,Palestinian prisoner,26 Palestinian prisoners,BACKWARD_ENTAILMENT
+dico_phrasis_0001649__en-en__original,dico_phrasis_0001649,26 Palestinian prisoners,Palestinian prisoner,FORWARD_ENTAILMENT
+dico_phrasis_0001653__en-en__flipped,dico_phrasis_0001653,New Zealand same-sex marriage,to NZ same-sex marriage,BACKWARD_ENTAILMENT
+dico_phrasis_0001653__en-en__original,dico_phrasis_0001653,to NZ same-sex marriage,New Zealand same-sex marriage,FORWARD_ENTAILMENT
+dico_phrasis_0001664__en-en__flipped,dico_phrasis_0001664,gay marriage,on gay rights,BACKWARD_ENTAILMENT
+dico_phrasis_0001664__en-en__original,dico_phrasis_0001664,on gay rights,gay marriage,FORWARD_ENTAILMENT
+dico_phrasis_0001672__en-en__flipped,dico_phrasis_0001672,Ukrainian officials,Ukrainian Prime Minister Azarov and entire government,BACKWARD_ENTAILMENT
+dico_phrasis_0001672__en-en__original,dico_phrasis_0001672,Ukrainian Prime Minister Azarov and entire government,Ukrainian officials,FORWARD_ENTAILMENT
+dico_phrasis_0001677__en-en__flipped,dico_phrasis_0001677,firewall Stonesoft,"Cloud-Based , Networked Firewall Specialist Stonesoft",BACKWARD_ENTAILMENT
+dico_phrasis_0001677__en-en__original,dico_phrasis_0001677,"Cloud-Based , Networked Firewall Specialist Stonesoft",firewall Stonesoft,FORWARD_ENTAILMENT
+dico_phrasis_0001680__en-en__flipped,dico_phrasis_0001680,near Australia 's Great Barrier Reef,at Great Barrier Reef,BACKWARD_ENTAILMENT
+dico_phrasis_0001680__en-en__original,dico_phrasis_0001680,at Great Barrier Reef,near Australia 's Great Barrier Reef,FORWARD_ENTAILMENT
+dico_phrasis_0001684__en-en__flipped,dico_phrasis_0001684,NATO soldier,Two NATO soldiers,BACKWARD_ENTAILMENT
+dico_phrasis_0001684__en-en__original,dico_phrasis_0001684,Two NATO soldiers,NATO soldier,FORWARD_ENTAILMENT
+dico_phrasis_0001687__en-en__flipped,dico_phrasis_0001687,As Australia PM,as new Australian PM,BACKWARD_ENTAILMENT
+dico_phrasis_0001687__en-en__original,dico_phrasis_0001687,as new Australian PM,As Australia PM,FORWARD_ENTAILMENT
+dico_phrasis_0001689__en-en__flipped,dico_phrasis_0001689,amid Chavez crisis,amid Chavez health crisis,BACKWARD_ENTAILMENT
+dico_phrasis_0001689__en-en__original,dico_phrasis_0001689,amid Chavez health crisis,amid Chavez crisis,FORWARD_ENTAILMENT
+dico_phrasis_0001695__en-en__flipped,dico_phrasis_0001695,From Canada Homes,from Calgary homes,BACKWARD_ENTAILMENT
+dico_phrasis_0001695__en-en__original,dico_phrasis_0001695,from Calgary homes,From Canada Homes,FORWARD_ENTAILMENT
+dico_phrasis_0001697__en-en__flipped,dico_phrasis_0001697,two Britons,Britons,BACKWARD_ENTAILMENT
+dico_phrasis_0001697__en-en__original,dico_phrasis_0001697,Britons,two Britons,FORWARD_ENTAILMENT
+dico_phrasis_0001700__en-en__flipped,dico_phrasis_0001700,Egypt,in Egypt,BACKWARD_ENTAILMENT
+dico_phrasis_0001700__en-en__original,dico_phrasis_0001700,in Egypt,Egypt,FORWARD_ENTAILMENT
+dico_phrasis_0001704__en-en__flipped,dico_phrasis_0001704,Mubarak,of Mubarak,BACKWARD_ENTAILMENT
+dico_phrasis_0001704__en-en__original,dico_phrasis_0001704,of Mubarak,Mubarak,FORWARD_ENTAILMENT
+dico_phrasis_0001705__en-en__flipped,dico_phrasis_0001705,insurance premium rise,higher car insurance premiums,BACKWARD_ENTAILMENT
+dico_phrasis_0001705__en-en__original,dico_phrasis_0001705,higher car insurance premiums,insurance premium rise,FORWARD_ENTAILMENT
+dico_phrasis_0001708__en-en__flipped,dico_phrasis_0001708,automatic spending cuts,harm of automatic spending cuts,BACKWARD_ENTAILMENT
+dico_phrasis_0001708__en-en__original,dico_phrasis_0001708,harm of automatic spending cuts,automatic spending cuts,FORWARD_ENTAILMENT
+dico_phrasis_0001712__en-en__flipped,dico_phrasis_0001712,Ahmadinejad,Iran 's Ahmadinejad,BACKWARD_ENTAILMENT
+dico_phrasis_0001712__en-en__original,dico_phrasis_0001712,Iran 's Ahmadinejad,Ahmadinejad,FORWARD_ENTAILMENT
+dico_phrasis_0001717__en-en__flipped,dico_phrasis_0001717,At least 13,At least 45,BACKWARD_ENTAILMENT
+dico_phrasis_0001717__en-en__original,dico_phrasis_0001717,At least 45,At least 13,FORWARD_ENTAILMENT
+dico_phrasis_0001720__en-en__flipped,dico_phrasis_0001720,in Egypt,in Cairo,BACKWARD_ENTAILMENT
+dico_phrasis_0001720__en-en__original,dico_phrasis_0001720,in Cairo,in Egypt,FORWARD_ENTAILMENT
+dico_phrasis_0001722__en-en__flipped,dico_phrasis_0001722,Afghan president,Karzai,BACKWARD_ENTAILMENT
+dico_phrasis_0001722__en-en__original,dico_phrasis_0001722,Karzai,Afghan president,FORWARD_ENTAILMENT
+dico_phrasis_0001723__en-en__flipped,dico_phrasis_0001723,for Taliban talks,for Taliban peace talks,BACKWARD_ENTAILMENT
+dico_phrasis_0001723__en-en__original,dico_phrasis_0001723,for Taliban peace talks,for Taliban talks,FORWARD_ENTAILMENT
+dico_phrasis_0001740__en-en__flipped,dico_phrasis_0001740,in a green field,in a lush green field,BACKWARD_ENTAILMENT
+dico_phrasis_0001740__en-en__original,dico_phrasis_0001740,in a lush green field,in a green field,FORWARD_ENTAILMENT
+dico_phrasis_0001745__en-en__flipped,dico_phrasis_0001745,A young girl,A young blonde girl,BACKWARD_ENTAILMENT
+dico_phrasis_0001745__en-en__original,dico_phrasis_0001745,A young blonde girl,A young girl,FORWARD_ENTAILMENT
+dico_phrasis_0001746__en-en__flipped,dico_phrasis_0001746,on the street,on a pedestrian sidewalk,BACKWARD_ENTAILMENT
+dico_phrasis_0001746__en-en__original,dico_phrasis_0001746,on a pedestrian sidewalk,on the street,FORWARD_ENTAILMENT
+dico_phrasis_0001762__en-en__flipped,dico_phrasis_0001762,on branches,amongst the bare branches of a tree,BACKWARD_ENTAILMENT
+dico_phrasis_0001762__en-en__original,dico_phrasis_0001762,amongst the bare branches of a tree,on branches,FORWARD_ENTAILMENT
+dico_phrasis_0001788__en-en__flipped,dico_phrasis_0001788,in front of building,in front of an apartment building,BACKWARD_ENTAILMENT
+dico_phrasis_0001788__en-en__original,dico_phrasis_0001788,in front of an apartment building,in front of building,FORWARD_ENTAILMENT
+dico_phrasis_0001790__en-en__flipped,dico_phrasis_0001790,A bird,A blue bird,BACKWARD_ENTAILMENT
+dico_phrasis_0001790__en-en__original,dico_phrasis_0001790,A blue bird,A bird,FORWARD_ENTAILMENT
+dico_phrasis_0001815__en-en__flipped,dico_phrasis_0001815,A white lamb,Little white lamb,BACKWARD_ENTAILMENT
+dico_phrasis_0001815__en-en__original,dico_phrasis_0001815,Little white lamb,A white lamb,FORWARD_ENTAILMENT
+dico_phrasis_0001826__en-en__flipped,dico_phrasis_0001826,a small airplane,near a small plane,BACKWARD_ENTAILMENT
+dico_phrasis_0001826__en-en__original,dico_phrasis_0001826,near a small plane,a small airplane,FORWARD_ENTAILMENT
+dico_phrasis_0001829__en-en__flipped,dico_phrasis_0001829,A blue moped,A blue scooter,BACKWARD_ENTAILMENT
+dico_phrasis_0001829__en-en__original,dico_phrasis_0001829,A blue scooter,A blue moped,FORWARD_ENTAILMENT
+dico_phrasis_0001837__en-en__flipped,dico_phrasis_0001837,A brown horse,Two brown horses,BACKWARD_ENTAILMENT
+dico_phrasis_0001837__en-en__original,dico_phrasis_0001837,Two brown horses,A brown horse,FORWARD_ENTAILMENT
+dico_phrasis_0001839__en-en__flipped,dico_phrasis_0001839,is laying,sleeping,BACKWARD_ENTAILMENT
+dico_phrasis_0001839__en-en__original,dico_phrasis_0001839,sleeping,is laying,FORWARD_ENTAILMENT
+dico_phrasis_0001843__en-en__flipped,dico_phrasis_0001843,street,in a street,BACKWARD_ENTAILMENT
+dico_phrasis_0001843__en-en__original,dico_phrasis_0001843,in a street,street,FORWARD_ENTAILMENT
+dico_phrasis_0001844__en-en__flipped,dico_phrasis_0001844,at table,at a dinner table,BACKWARD_ENTAILMENT
+dico_phrasis_0001844__en-en__original,dico_phrasis_0001844,at a dinner table,at table,FORWARD_ENTAILMENT
+dico_phrasis_0001849__en-en__flipped,dico_phrasis_0001849,A double decker bus,A red double decker bus,BACKWARD_ENTAILMENT
+dico_phrasis_0001849__en-en__original,dico_phrasis_0001849,A red double decker bus,A double decker bus,FORWARD_ENTAILMENT
+dico_phrasis_0001860__en-en__flipped,dico_phrasis_0001860,of people,of black people,BACKWARD_ENTAILMENT
+dico_phrasis_0001860__en-en__original,dico_phrasis_0001860,of black people,of people,FORWARD_ENTAILMENT
+dico_phrasis_0001885__en-en__flipped,dico_phrasis_0001885,in the field,in a grassy field,BACKWARD_ENTAILMENT
+dico_phrasis_0001885__en-en__original,dico_phrasis_0001885,in a grassy field,in the field,FORWARD_ENTAILMENT
+dico_phrasis_0001890__en-en__flipped,dico_phrasis_0001890,next to a yellow sports car,in front of yellow corvette,BACKWARD_ENTAILMENT
+dico_phrasis_0001890__en-en__original,dico_phrasis_0001890,in front of yellow corvette,next to a yellow sports car,FORWARD_ENTAILMENT
+dico_phrasis_0001899__en-en__flipped,dico_phrasis_0001899,Two people,Two boys,BACKWARD_ENTAILMENT
+dico_phrasis_0001899__en-en__original,dico_phrasis_0001899,Two boys,Two people,FORWARD_ENTAILMENT
+dico_phrasis_0001912__en-en__flipped,dico_phrasis_0001912,a street,on a city street,BACKWARD_ENTAILMENT
+dico_phrasis_0001912__en-en__original,dico_phrasis_0001912,on a city street,a street,FORWARD_ENTAILMENT
+dico_phrasis_0001915__en-en__flipped,dico_phrasis_0001915,next to a cow,next to a brown cow,BACKWARD_ENTAILMENT
+dico_phrasis_0001915__en-en__original,dico_phrasis_0001915,next to a brown cow,next to a cow,FORWARD_ENTAILMENT
+dico_phrasis_0001928__en-en__flipped,dico_phrasis_0001928,on a blue car,of a blue old-fashioned car,BACKWARD_ENTAILMENT
+dico_phrasis_0001928__en-en__original,dico_phrasis_0001928,of a blue old-fashioned car,on a blue car,FORWARD_ENTAILMENT
+dico_phrasis_0001934__en-en__flipped,dico_phrasis_0001934,of a sheep,of a white sheep,BACKWARD_ENTAILMENT
+dico_phrasis_0001934__en-en__original,dico_phrasis_0001934,of a white sheep,of a sheep,FORWARD_ENTAILMENT
+dico_phrasis_0001947__en-en__original,dico_phrasis_0001947,off Mexico,on Mexico,NEGATIVE_OTHER
+dico_phrasis_0001964__en-en__original,dico_phrasis_0001964,of the front end,of the rear,NEGATIVE_OTHER
+dico_phrasis_0001995__en-en__original,dico_phrasis_0001995,Russian Prime Minister,Russia,NEGATIVE_OTHER
+dico_phrasis_0001997__en-en__original,dico_phrasis_0001997,court ruling,top court,NEGATIVE_OTHER
+dico_phrasis_0002006__en-en__original,dico_phrasis_0002006,in Jordan Valley,in West Bank attack,NEGATIVE_OTHER
+dico_phrasis_0002019__en-en__original,dico_phrasis_0002019,one man,eleven,NEGATIVE_OTHER
+dico_phrasis_0002032__en-en__original,dico_phrasis_0002032,fatal,"1 dead , 40 hospitalized",NEGATIVE_OTHER
+dico_phrasis_0002074__en-en__original,dico_phrasis_0002074,in dark blue waters,at the beach,NEGATIVE_OTHER
+dico_phrasis_0002082__en-en__original,dico_phrasis_0002082,A boy,A dog,NEGATIVE_OTHER
+dico_phrasis_0002134__en-en__original,dico_phrasis_0002134,rides a bicycle,walking,NEGATIVE_OTHER
+dico_phrasis_0002153__en-en__original,dico_phrasis_0002153,17 civilians,10 police,NEGATIVE_OTHER
+dico_phrasis_0002168__en-en__original,dico_phrasis_0002168,Nelson Mandela memorial service,Nelson Mandela dies,NEGATIVE_OTHER
+dico_phrasis_0002190__en-en__original,dico_phrasis_0002190,in protest,Turkey unrest,NEGATIVE_OTHER
+dico_phrasis_0002200__en-en__original,dico_phrasis_0002200,into North,North Korea,NEGATIVE_OTHER
+dico_phrasis_0002203__en-en__original,dico_phrasis_0002203,10 young girls,nine,NEGATIVE_OTHER
+dico_phrasis_0002226__en-en__original,dico_phrasis_0002226,gun control debate,on gun control bill,NEGATIVE_OTHER
+dico_phrasis_0002230__en-en__original,dico_phrasis_0002230,more than 500 people,400,NEGATIVE_OTHER
+dico_phrasis_0002235__en-en__original,dico_phrasis_0002235,UN resolution,Germany,NEGATIVE_OTHER
+dico_phrasis_0002238__en-en__original,dico_phrasis_0002238,to power,majority,NEGATIVE_OTHER
+dico_phrasis_0002262__en-en__original,dico_phrasis_0002262,use of chemical weapons,over chemical weapons claims,NEGATIVE_OTHER
+dico_phrasis_0002285__en-en__original,dico_phrasis_0002285,near two tiny animals,near her children,NEGATIVE_OTHER
+dico_phrasis_0002335__en-en__original,dico_phrasis_0002335,on purple fabric,on a brown tarp,NEGATIVE_OTHER
+dico_phrasis_0002389__en-en__original,dico_phrasis_0002389,after India buildings collapse,from Bangladesh building collapse,NEGATIVE_OTHER
+dico_phrasis_0002402__en-en__original,dico_phrasis_0002402,in Singapore,in India,NEGATIVE_OTHER
+dico_phrasis_0002422__en-en__original,dico_phrasis_0002422,Powerful 7.6 quake,Powerful 6.9 quake,NEGATIVE_OTHER
+dico_phrasis_0002433__en-en__original,dico_phrasis_0002433,to release,Releases,NEGATIVE_OTHER
+dico_phrasis_0002439__en-en__original,dico_phrasis_0002439,Pro-Russia rebels,Syria rebels,NEGATIVE_OTHER
+dico_phrasis_0002441__en-en__original,dico_phrasis_0002441,to lead the Federal Reserve,as US Federal Reserve chief,NEGATIVE_OTHER
+dico_phrasis_0002450__en-en__original,dico_phrasis_0002450,in Afghanistan election race,in Afghan presidential elections,NEGATIVE_OTHER
+dico_phrasis_0002451__en-en__original,dico_phrasis_0002451,southwest Pakistan,southern Pakistan,NEGATIVE_OTHER
+dico_phrasis_0002453__en-en__original,dico_phrasis_0002453,in Pakistan bus bombing,in Pakistan church bombing,NEGATIVE_OTHER
+dico_phrasis_0002454__en-en__original,dico_phrasis_0002454,in Bangkok shooting,in US school shooting,NEGATIVE_OTHER
+dico_phrasis_0002461__en-en__original,dico_phrasis_0002461,of 6.3 magnitude,of 6 magnitude,NEGATIVE_OTHER
+dico_phrasis_0002468__en-en__original,dico_phrasis_0002468,over peace talks,Ahead of Peace Talks,NEGATIVE_OTHER
+dico_phrasis_0002496__en-en__original,dico_phrasis_0002496,Ukraine,in Syria,NEGATIVE_OTHER
+dico_phrasis_0002507__en-en__original,dico_phrasis_0002507,Tuesday,on Friday,NEGATIVE_OTHER
+dico_phrasis_0002509__en-en__original,dico_phrasis_0002509,19 Firefighters,19 Hotshots,NEGATIVE_OTHER
+dico_phrasis_0002511__en-en__original,dico_phrasis_0002511,outspoken Rice,Susan Rice,NEGATIVE_OTHER
+dico_phrasis_0002517__en-en__original,dico_phrasis_0002517,to 6.1184,to 6.1510,NEGATIVE_OTHER
+dico_phrasis_0002518__en-en__original,dico_phrasis_0002518,loses contact,vanishes,NEGATIVE_OTHER
+dico_phrasis_0002543__en-en__original,dico_phrasis_0002543,on a metal bar,on a railing,NEGATIVE_OTHER
+dico_phrasis_0002568__en-en__original,dico_phrasis_0002568,with a pink collar,with the red collar,NEGATIVE_OTHER
+dico_phrasis_0002578__en-en__original,dico_phrasis_0002578,with a dog,A brown dog,NEGATIVE_OTHER
+dico_phrasis_0002585__en-en__original,dico_phrasis_0002585,goes down,going over,NEGATIVE_OTHER
+dico_phrasis_0002593__en-en__original,dico_phrasis_0002593,with a gemmed collar,with a blue collar,NEGATIVE_OTHER
+dico_phrasis_0002642__en-en__original,dico_phrasis_0002642,near a forest,in the forest,NEGATIVE_OTHER
+dico_phrasis_0002649__en-en__original,dico_phrasis_0002649,a red shirt,a red sweater,NEGATIVE_OTHER
+dico_phrasis_0002650__en-en__original,dico_phrasis_0002650,Two large black dogs,Two white dogs,NEGATIVE_OTHER
+dico_phrasis_0002656__en-en__original,dico_phrasis_0002656,doing a trick,riding up,NEGATIVE_OTHER
+dico_phrasis_0002660__en-en__original,dico_phrasis_0002660,are playing on,are standing,NEGATIVE_OTHER
+dico_phrasis_0002718__en-en__original,dico_phrasis_0002718,to 15,to 11,NEGATIVE_OTHER
+dico_phrasis_0002742__en-en__original,dico_phrasis_0002742,from National Zoo,to National Zoo,NEGATIVE_OTHER
+dico_phrasis_0002746__en-en__original,dico_phrasis_0002746,'s presidential candidates,as presidential candidate,NEGATIVE_OTHER
+dico_phrasis_0002760__en-en__original,dico_phrasis_0002760,on Syrian border,near Syrian border,NEGATIVE_OTHER
+dico_phrasis_0002763__en-en__original,dico_phrasis_0002763,North Korea 's third test,North Korea nuclear test,NEGATIVE_OTHER
+dico_phrasis_0002773__en-en__original,dico_phrasis_0002773,to 6.2767,to 6.1818,NEGATIVE_OTHER
+dico_phrasis_0002820__en-en__original,dico_phrasis_0002820,in Iraq,across Iraq,NEGATIVE_OTHER
+dico_phrasis_0002832__en-en__original,dico_phrasis_0002832,to Boston bombing charges,in Boston Marathon bombing,NEGATIVE_OTHER
+dico_phrasis_0002852__en-en__original,dico_phrasis_0002852,7.2-magnitude quake,7.7-magnitude earthquake,NEGATIVE_OTHER
+dico_phrasis_0002870__en-en__original,dico_phrasis_0002870,as Thais Protest,Thai protest day,NEGATIVE_OTHER
+dico_phrasis_0002897__en-en__original,dico_phrasis_0002897,on Monday,on Thursday,NEGATIVE_OTHER
+dico_phrasis_0002910__en-en__original,dico_phrasis_0002910,cancer battle new,he has skin cancer,NEGATIVE_OTHER
+dico_phrasis_0002911__en-en__original,dico_phrasis_0002911,Mistake,possible ` mistake ',NEGATIVE_OTHER
+dico_phrasis_0002932__en-en__original,dico_phrasis_0002932,over alleged bribery,with accepting $ 3m bribe,NEGATIVE_OTHER
+dico_phrasis_0002941__en-en__original,dico_phrasis_0002941,Dozens dead,98 dead,NEGATIVE_OTHER
+dico_phrasis_0002957__en-en__original,dico_phrasis_0002957,ISAF soldier,British soldier,NEGATIVE_OTHER
+dico_phrasis_0002963__en-en__original,dico_phrasis_0002963,6 March 2013,12 March 2013,NEGATIVE_OTHER
+dico_phrasis_0003004__en-en__original,dico_phrasis_0003004,on the tracks,on the train track,NEGATIVE_OTHER
+dico_phrasis_0003029__en-en__original,dico_phrasis_0003029,A lamb,A sheep,NEGATIVE_OTHER
+dico_phrasis_0003034__en-en__original,dico_phrasis_0003034,dressed,dressed up,NEGATIVE_OTHER
+dico_phrasis_0003039__en-en__original,dico_phrasis_0003039,at sunset,near the sunset,NEGATIVE_OTHER
+dico_phrasis_0003040__en-en__original,dico_phrasis_0003040,A yellow parrot,A yellow and orange bird,NEGATIVE_OTHER
+dico_phrasis_0003042__en-en__original,dico_phrasis_0003042,on a hillside,on a hill,NEGATIVE_OTHER
+dico_phrasis_0003058__en-en__original,dico_phrasis_0003058,a white horse,a brown horse,NEGATIVE_OTHER
+dico_phrasis_0003071__en-en__original,dico_phrasis_0003071,into the camera,at the camera,NEGATIVE_OTHER
+dico_phrasis_0003082__en-en__original,dico_phrasis_0003082,at a black sheep,at a brown sheep,NEGATIVE_OTHER
+dico_phrasis_0003086__en-en__original,dico_phrasis_0003086,Four women and two men,A group of people,NEGATIVE_OTHER
+dico_phrasis_0003091__en-en__original,dico_phrasis_0003091,atop a red an yellow motorcycle,on a red and yellow motorcycle,NEGATIVE_OTHER
+dico_phrasis_0003102__en-en__original,dico_phrasis_0003102,Domestic cat,A white cat,NEGATIVE_OTHER
+dico_phrasis_0003105__en-en__original,dico_phrasis_0003105,through the streets,down a street,NEGATIVE_OTHER
+dico_phrasis_0003121__en-en__original,dico_phrasis_0003121,inside a train station,at the train station,NEGATIVE_OTHER
+dico_phrasis_0003131__en-en__original,dico_phrasis_0003131,of the yard,in the field,NEGATIVE_OTHER
+dico_phrasis_0003140__en-en__original,dico_phrasis_0003140,A black train,A long train,NEGATIVE_OTHER
+dico_phrasis_0003146__en-en__original,dico_phrasis_0003146,Black bird,Blue bird,NEGATIVE_OTHER
+dico_phrasis_0003153__en-en__original,dico_phrasis_0003153,with computer monitor,with two monitors,NEGATIVE_OTHER
+dico_phrasis_0003155__en-en__original,dico_phrasis_0003155,on a crowded street,on a city street,NEGATIVE_OTHER
+dico_phrasis_0003172__en-en__original,dico_phrasis_0003172,in front of a building,outside a decrepit building,NEGATIVE_OTHER
+dico_phrasis_0003177__en-en__original,dico_phrasis_0003177,A large jet,A passenger jet,NEGATIVE_OTHER
+dico_phrasis_0003228__en-en__original,dico_phrasis_0003228,a small bicycle,on a bike,NEGATIVE_OTHER
+dico_phrasis_0003230__en-en__original,dico_phrasis_0003230,Two women,Three men,NEGATIVE_OTHER
+dico_phrasis_0003234__en-en__original,dico_phrasis_0003234,A orange and white cat,A ginger cat,NEGATIVE_OTHER
+dico_phrasis_0003239__en-en__original,dico_phrasis_0003239,of a glass bottle of Coca Cola,of a short squat Coca-cola bottle,NEGATIVE_OTHER
+dico_phrasis_0003247__en-en__original,dico_phrasis_0003247,with one person,as one,NEGATIVE_OTHER
+dico_phrasis_0003248__en-en__original,dico_phrasis_0003248,A horse rider,A woman,NEGATIVE_OTHER
+dico_phrasis_0003255__en-en__original,dico_phrasis_0003255,A black and white photo,A black and white scene,NEGATIVE_OTHER
+dico_phrasis_0003257__en-en__original,dico_phrasis_0003257,on a cream sofa,on a white sofa,NEGATIVE_OTHER
+dico_phrasis_0003266__en-en__original,dico_phrasis_0003266,a sweater,a jacket,NEGATIVE_OTHER
+dico_phrasis_0003287__en-en__original,dico_phrasis_0003287,inside of a sink,in bathroom sink,NEGATIVE_OTHER
+dico_phrasis_0003295__en-en__original,dico_phrasis_0003295,Large silver locomotive engine,of a silver train engine,NEGATIVE_OTHER
+dico_phrasis_0003315__en-en__original,dico_phrasis_0003315,on a brown chair,on a yellow chair,NEGATIVE_OTHER
