@@ -3,7 +3,7 @@
 #SBATCH --time=04:00:00
 #SBATCH --partition=gpu
 #SBATCH --gpus-per-node=1
-#SBATCH --mem=32G
+#SBATCH --mem=44G
 #SBATCH --output=logs/output/%x_%j.out
 #SBATCH --error=logs/error/%x_%j.err
 

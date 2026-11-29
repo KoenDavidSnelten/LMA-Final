@@ -7,3 +7,7 @@ venvs/
 logs/
 .out
 .err
+
+__pycache__/
+decoder-models/output/
+decoder-models/error/
