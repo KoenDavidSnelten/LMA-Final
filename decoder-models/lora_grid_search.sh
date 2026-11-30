@@ -1,9 +1,9 @@
 #!/bin/bash
 #SBATCH --job-name=lora_grid
-#SBATCH --time=08:00:00
+#SBATCH --time=01:30:00
 #SBATCH --partition=gpu
 #SBATCH --gpus-per-node=a100:1
-#SBATCH --mem=32G
+#SBATCH --mem=48G
 #SBATCH --output=grid_logs/output/%x_%A_%a.out
 #SBATCH --error=grid_logs/error/%x_%A_%a.err
 #SBATCH --array=0-44

@@ -1,12 +1,12 @@
-.zip
-.pdf
-.ENV
+*.zip
+*.pdf
+*.ENV
 venv/
 venvs/
 
 logs/
-.out
-.err
+*.out
+*.err
 
 __pycache__/
 decoder-models/output/
